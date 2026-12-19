@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Showcase Lab</title>
+  <style>
+    :root { color-scheme: light dark; --accent: #e8590c; }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; min-height: 100vh; display: grid; place-items: center;
+      font-family: system-ui, -apple-system, sans-serif;
+      background: Canvas; color: CanvasText; padding: 24px;
+    }
+    main { max-width: 560px; width: 100%; }
+    .tag {
+      display: inline-block; font-size: 12px; letter-spacing: .08em; text-transform: uppercase;
+      color: var(--accent); border: 1px solid var(--accent); border-radius: 999px; padding: 4px 10px;
+    }
+    h1 { font-size: clamp(32px, 8vw, 48px); margin: 16px 0 8px; line-height: 1.1; }
+    p { opacity: .75; line-height: 1.5; }
+    ul { list-style: none; padding: 0; margin: 32px 0 0; display: grid; gap: 12px; }
+    li a {
+      display: block; padding: 16px; border-radius: 12px; text-decoration: none; color: inherit;
+      border: 1px solid color-mix(in srgb, CanvasText 15%, transparent);
+    }
+    li a:hover { border-color: var(--accent); }
+    footer { margin-top: 40px; font-size: 13px; opacity: .5; }
+  </style>
+</head>
+<body>
+  <main>
+    <span class="tag">Showcase</span>
+    <h1>Showcase Lab</h1>
+    <p>Experiments that graduated from prototype. Each one lives in its own folder here and goes live on every push.</p>
+    <ul>
+      <li><a href="#">First experiment &mdash; coming soon</a></li>
+    </ul>
+    <footer>Deployed with Cloudflare Workers</footer>
+  </main>
+</body>
+</html>
