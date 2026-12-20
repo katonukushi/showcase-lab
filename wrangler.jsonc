@@ -9,5 +9,7 @@
   // public production URL: showcase-lab.<subdomain>.workers.dev
   "workers_dev": true,
   // one preview URL per branch: <branch>-showcase-lab.<subdomain>.workers.dev
-  "preview_urls": true
+  "preview_urls": true,
+  // required by `wrangler preview` (branch preview builds); may stay empty
+  "previews": {}
 }
